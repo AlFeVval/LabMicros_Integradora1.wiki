@@ -33,6 +33,6 @@ Por ultimo pero menos importante, me aseguré que se pueda controlar con los 3 b
 ## Conclusiones
 Esta práctica me hizo darme cuenta que con un giro de enfoque se puede lograr cualquier cosa, aun sin que este este implementado de manera nativa como lo es el operador de división. Ha sido muy ilustrativa y quiero agradecer la oportunidad que nos me dio para poder entregar algo. Espero pueda apreciar este pequeño espacio de agradecimiento y muchas gracias por el tiempo de lectura.
 
-## VIDEOS
-(espero se suba pronto) - simulación
+## Videos
+https://youtu.be/7cZSHAcD5Kc - simulación
 (espero armarla pronto) - practica fisica
