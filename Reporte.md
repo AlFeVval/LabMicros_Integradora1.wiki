@@ -35,4 +35,5 @@ Esta práctica me hizo darme cuenta que con un giro de enfoque se puede lograr c
 
 ## Videos
 https://youtu.be/7cZSHAcD5Kc - simulación
-(espero armarla pronto) - practica fisica
+
+https://youtu.be/QdB_qYribpk - practica física
